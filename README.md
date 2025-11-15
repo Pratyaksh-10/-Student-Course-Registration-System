@@ -55,7 +55,7 @@ Handled using **`FileHandler.java`**:
 ```json
 {
   "id": "S001",
-  "name": "Ayush Goel",
+  "name": "Pratyaksh Bhandari",
   "courses": ["C101", "C102"]
 }
 ```
